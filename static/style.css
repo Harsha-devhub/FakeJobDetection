@@ -1,0 +1,23 @@
+body{
+    font-family: Arial;
+    background:#f0f2f5;
+    text-align:center;
+}
+
+.container{
+    margin-top:80px;
+}
+
+textarea{
+    width:500px;
+    height:180px;
+    padding:10px;
+}
+
+button{
+    padding:10px 25px;
+    background:blue;
+    color:white;
+    border:none;
+    margin-top:10px;
+}

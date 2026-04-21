@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake Job Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Fake Job Posting Detection</h1>
+
+    <form action="/predict" method="post">
+        <textarea name="jobtext" placeholder="Paste Job Description Here..." required></textarea>
+        <br>
+        <button type="submit">Check Job</button>
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+</div>
+
+</body>
+</html>
